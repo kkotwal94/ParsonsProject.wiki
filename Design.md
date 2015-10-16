@@ -1,1 +1,1 @@
-![](http://imgur.com/gallery/wSihvoU/new)
+[Design](http://imgur.com/wSihvoU)
